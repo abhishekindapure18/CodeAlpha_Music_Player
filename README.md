@@ -6,31 +6,20 @@ This project demonstrates frontend development skills and implements core music 
 ---
 
 ## Features
-
-▶️ Play & Pause music
-
-⏭️ Next and Previous track controls
-
-🔁 Repeat playlist mode
-
-🔂 Repeat single track
-
-🔀 Shuffle mode
-
-📃 Dynamic playlist rendering
-
-🎶 Highlights currently playing song
-
-⏱️ Interactive progress bar with seek support
-
-📱 Responsive and modern UI design
+- ▶️ Play & Pause music
+- ⏭️ Next and Previous track controls
+- 🔁 Repeat playlist mode
+- 🔂 Repeat single track
+- 🔀 Shuffle mode
+- 📃 Dynamic playlist rendering
+- 🎶 Highlights currently playing song
+- ⏱️ Interactive progress bar with seek support
+- 📱 Responsive and modern UI design
 
 ---
 
 ## 🛠️ Tech Stack
 
-HTML5 – Structure and layout
-
-CSS3 – Styling, gradients, animations
-
-JavaScript (ES6) – Music logic and interactivity
+- HTML5 – Structure and layout
+- CSS3 – Styling, gradients, animations
+- JavaScript (ES6) – Music logic and interactivity
